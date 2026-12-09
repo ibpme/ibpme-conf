@@ -28,7 +28,7 @@ Rules and prerogative that apply to every project, regardless of which coding ag
 
 Run via `uv run script.py` or directly as `./script.py` (after `chmod +x`).
 
-- If possible it is encouraged to use type annotations/type hints when writing Python code
+- Add type hints to Python code.
 
 ## Comments
 
@@ -59,7 +59,7 @@ Follow these rules when responding or writing content for the user:
 7. No "not just X, but Y". State the point.
 8. No "from X to Y" unless X and Y sit on a real scale.
 9. No decorative emojis.
-10. Cut bridge phrases ("this is more than just", "when it comes to", "this is more than just"). Start the next sentence with a noun or verb. The reader does not need to be told a new thought is coming.
+10. Cut bridge phrases ("when it comes to", "this is more than just"). Start the next sentence with a noun or verb. The reader does not need to be told a new thought is coming.
 11. Use the plain word: "use", not "utilize" or "leverage".
 12. No metaphor, aphorism, personified code, or figurative verb where a literal phrase exists.
 13. Write whole sentences with their articles and verbs. Spell out arrows and abbreviations.
